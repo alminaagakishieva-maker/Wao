@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Моё лето 2026</title>
+    <style>
+        body {
+            background: #fdf6e3;
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            text-align: center;
+        }
+        h1 {
+            color: #ff6b35;
+            font-size: 48px;
+        }
+        .gallery img {
+            width: 200px;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 20px;
+            margin: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+        .story {
+            background: white;
+            padding: 20px;
+            border-radius: 30px;
+            margin: 20px 0;
+            font-size: 18px;
+            line-height: 1.6;
+        }
+        button {
+            background: #ff6b35;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 20px;
+            border-radius: 50px;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+        button:hover {
+            background: #e55a2b;
+        }
+        #secret {
+            margin-top: 20px;
+            font-size: 24px;
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>мой сайт</h1>
+
+    <!-- Тут будут твои фотки -->
+    <div class="gallery">
+        <img src="images/photo1.jpg" alt="Фото 1">
+        <img src="images/photo2.jpg" alt="Фото 2">
+        <img src="images/photo3.jpg" alt="Фото 3">
+    </div>
+
+    <!-- Текст про лето -->
+    <div class="story">
+        <p>Это мой сайт</p>
+        <p>привет</p>
+    </div>
+
+    <!-- Секретная кнопка -->
+    <button onclick="showSurprise()">🎉 Нажми, если скучаешь</button>
+    <div id="secret">🥳 Ты крутая!</div>
+
+    <script>
+        function showSurprise() {
+            document.getElementById('secret').style.display = 'block';
+            // Эффект конфетти (простой)
+            alert('🎊 Летние воспоминания навсегда!');
+        }
+    </script>
+
+</body>
+</html>
